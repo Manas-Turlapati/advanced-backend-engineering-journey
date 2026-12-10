@@ -1,0 +1,49 @@
+# Level 6 – PostgreSQL Transactions & ACID
+
+## Topics Completed
+
+- **Transactions**
+
+  - Understanding database transactions
+  - Why transactions are important
+
+-  **ACID Properties**
+
+  - Atomicity
+  - Consistency
+  - Isolation
+  - Durability
+
+-  **BEGIN, COMMIT & ROLLBACK**
+
+  - Starting a transaction using `BEGIN`
+  - Saving changes using `COMMIT`
+  - Reverting changes using `ROLLBACK`
+  - Understanding aborted transactions
+
+- **SAVEPOINT**
+
+  - Creating checkpoints inside transactions
+  - Using `ROLLBACK TO SAVEPOINT`
+  - Understanding partial rollback
+
+- **Transaction Isolation Levels**
+
+  - READ UNCOMMITTED
+  - READ COMMITTED
+  - REPEATABLE READ
+  - SERIALIZABLE
+  - Understanding dirty reads, non-repeatable reads and phantom reads
+  - Practising REPEATABLE READ using two PostgreSQL sessions
+
+## Practical Work
+
+- Created an accounts table.
+- Performed a bank transfer using transactions.
+- Tested COMMIT and ROLLBACK.
+- Practised partial rollback using SAVEPOINT.
+- Tested transaction isolation using two PostgreSQL sessions.
+
+## Status
+
+**Level 6 Completed**
