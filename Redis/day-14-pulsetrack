@@ -1,0 +1,82 @@
+# PulseTrack – Real-Time Analytics Engine
+
+A backend engineering project focused on understanding Redis caching, database performance optimization, and real-time product analytics using Node.js, PostgreSQL, and Redis.
+
+### Project Overview
+
+PulseTrack aims to simulate a real-world product analytics system that tracks product views, identifies trending products, and improves API performance using Redis.
+
+### Tech Stack
+
+- **Node.js** – Backend runtime
+- **Express.js** – REST API framework
+- **PostgreSQL** – Persistent relational database
+- **Redis** – In-memory data store and caching
+- **Docker** – Redis containerization
+- **Autocannon** – API load testing
+
+### Today's Progress
+
+- [x] Initialized the Node.js project.
+- [x] Installed Express.js and required dependencies.
+- [x] Created the PostgreSQL database.
+- [x] Designed the initial database tables:
+  - `products`
+  - `product_views`
+- [x] Set up Redis using Docker.
+- [x] Connected Redis with the Node.js application.
+- [x] Created a reusable Redis client configuration.
+- [x] Explored Redis client connection management.
+
+### Database Design
+
+**Products Table**
+- id
+- name
+- description
+- price
+- category
+- stock
+- created_at
+- updated_at
+
+**Product Views Table**
+- id
+- product_id
+- viewed_at
+
+### Redis Concepts Practiced
+
+1. Redis Server vs Redis Client.
+2. Connecting Node.js to Redis.
+3. Creating a reusable Redis client.
+4. Establishing and managing Redis connections.
+5. Redis Docker container basics.
+
+### Upcoming Tasks
+
+- [ ] Complete and verify Redis connection initialization.
+- [ ] Implement Product CRUD APIs.
+- [ ] Establish a PostgreSQL-only performance baseline.
+- [ ] Integrate Redis caching using GET and SET.
+- [ ] Implement Cache-Aside Pattern.
+- [ ] Implement TTL and cache invalidation.
+- [ ] Implement Redis counters using INCR.
+- [ ] Build trending product rankings using Sorted Sets.
+- [ ] Benchmark performance using Autocannon.
+
+### Project Objective
+
+The primary objective is to understand how Redis improves backend performance through practical implementation and measurable benchmarking.
+
+Compare:
+
+1. PostgreSQL-only API.
+2. PostgreSQL + Redis caching.
+3. PostgreSQL + Redis caching + query optimization.
+
+Measure requests per second, average latency, p95/p99 latency, cache hit ratio, and database query load.
+
+---
+
+**Day 1 Status:** Project initialized. Database setup completed. Redis integration initiated.
