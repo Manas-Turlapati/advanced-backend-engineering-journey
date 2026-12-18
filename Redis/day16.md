@@ -52,7 +52,8 @@ Learned about cache stampede (thundering herd).
 
 ### 1. Initial PostgreSQL Request and Redis Cache Population
 
-<!-- INSERT SCREENSHOT 1 HERE -->
+<img width="1916" height="1078" alt="Screenshot 2026-12-18 215532" src="https://github.com/user-attachments/assets/e5d6d361-d4c2-489b-a05e-f3164eb29535" />
+
 
 *First request: 127 ms. Data retrieved from PostgreSQL and cached in Redis.*
 
@@ -60,7 +61,8 @@ Learned about cache stampede (thundering herd).
 
 <!-- INSERT SCREENSHOT 2 HERE -->
 
-*Subsequent request: 5 ms. Data retrieved from Redis.*
+<img width="1911" height="1072" alt="Screenshot 2026-12-18 215544" src="https://github.com/user-attachments/assets/d65a61e3-9226-4510-8457-5b5a9b807fb6" />
+
 
 ## 🛠️ Technologies Used
 
